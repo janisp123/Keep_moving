@@ -1,6 +1,3 @@
-# =============================
-# SECTION 1 (README.md): Title
-# =============================
 # Keep Moving — Life Simulation Game
 
 A browser-only game about momentum, choices, and the inevitability of time.  
@@ -8,11 +5,7 @@ No backend, no tracking. Just **HTML + CSS + JavaScript**.
 
 > **Note:** This game was made with ChatGPT-5 and guided by Janis Paegle.
 
----
-
-# =================================
-# SECTION 2 (README.md): Concept
-# =================================
+## Concept
 You are placed between **Death** (left) and the **King** (right).  
 
 Life naturally drifts you left, while pressing forward takes effort.  
@@ -28,11 +21,7 @@ Zones represent different seasons of life:
 The game runs continuously: you drift, age, and face new challenges.  
 When you die, it shows your **final age** and whether you reached the King.
 
----
-
-# =========================================
-# SECTION 3 (README.md): Philosophy
-# =========================================
+## Philosophy
 This game is designed as a mirror of real life:
 
 - **You cannot control age.** Time moves on regardless.  
@@ -46,11 +35,7 @@ This game is designed as a mirror of real life:
 
 Ultimately, everyone dies. The journey and what you do along the way is what changes.
 
----
-
-# ====================================
-# SECTION 4 (README.md): How to Play
-# ====================================
+## How to Play
 **Start:**  
 - Enter your **name** and **age**, then press **Start Game**.  
 
@@ -64,70 +49,35 @@ Ultimately, everyone dies. The journey and what you do along the way is what cha
 - Age increases automatically (1 second = 1 year).  
 - Dying hides the track and shows your result card.  
 
----
-
-# ==================================================
-# SECTION 5 (README.md): Difficulty (current tuning)
-# ==================================================
+## Difficulty (current tuning)
 - Ages 1–10: Life is slow, few problems (grey, small).  
 - Ages 20–50: Prime years — best chance to push higher.  
 - Older years: Problems are larger, appear more often, and zones get harder.  
 - Death occurs when you drift fully left.  
 
----
-
-# ===========================================
-# SECTION 6 (README.md): How to Run (Local)
-# ===========================================
+## How to Run (Local)
 No install, no server needed.
 
-1. Place these files in one folder:
-   - `index.html`
-   - `style.css`
-   - `main.js`
-   - `patches/registry.js`
-   - `diagnostics.js`
-2. Double-click **index.html** to open it in your browser.
+1. Download or clone this repository and keep its folder structure.
+2. Open `index.html` in your browser.
 
 Tip: Chrome, Edge, and Firefox work best. Safari may need a local server.
 
----
+## How to Publish (GitHub Pages)
+For a copy hosted on GitHub, open **Settings → Pages**, choose **Deploy from a branch**, and select the branch containing `index.html` and the `/(root)` folder. This repository uses `master`.  
 
-# ==================================================
-# SECTION 7 (README.md): How to Publish (GitHub Pages)
-# ==================================================
-1. Create a new GitHub repo.  
-2. Add the files above to the repo root.  
-3. Commit & push.  
-4. In the repo, go to **Settings → Pages**:
-   - **Source:** “Deploy from a branch”  
-   - **Branch:** `main` (root)  
-5. Save. After it builds, you’ll get a public URL.  
-
----
-
-# ===========================================
-# SECTION 8 (README.md): Files in this Build
-# ===========================================
+## Files in this Build
 - `index.html` — structure and UI (disclaimer, game area, overlays).  
 - `style.css` — visuals (zones, HUD, highlights, game over).  
 - `main.js` — game state, drift, zones, death messaging, controls.  
 - `patches/registry.js` — patch registry (simple versioning).  
 - `diagnostics.js` — placeholder for project diagnostics.  
 
----
-
-# ============================================
-# SECTION 9 (README.md): Privacy & Safety
-# ============================================
+## Privacy & Safety
 - No network calls, analytics, or trackers.  
 - No tokens, no sensitive data.  
 - Safe to host and share publicly.  
 
----
-
-# ======================================
-# SECTION 10 (README.md): License
-# ======================================
+## License
 If you plan to share or accept contributions, add a license file (MIT is common).  
 Without one, default copyright applies — people can play, but reuse is unclear.
