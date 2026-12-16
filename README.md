@@ -70,8 +70,6 @@ For a copy hosted on GitHub, open **Settings → Pages**, choose **Deploy from a
 - `index.html` — structure and UI (disclaimer, game area, overlays).  
 - `style.css` — visuals (zones, HUD, highlights, game over).  
 - `main.js` — game state, drift, zones, death messaging, controls.  
-- `patches/registry.js` — patch registry (simple versioning).  
-- `diagnostics.js` — placeholder for project diagnostics.  
 
 ## Privacy & Safety
 - No network calls, analytics, or trackers.  
