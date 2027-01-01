@@ -1,9 +1,6 @@
 # Keep Moving — Life Simulation Game
 
-A browser-only game about momentum, choices, and the inevitability of time.  
-No backend, no tracking. Just **HTML + CSS + JavaScript**.
-
-> **Note:** This game was made with ChatGPT-5 and guided by Janis Paegle.
+An early hobby experiment about momentum, choices and time. I made it with help from AI, using HTML, CSS and JavaScript. It runs in a browser without an install or backend.
 
 ## Concept
 You are placed between **Death** (left) and the **King** (right).  
@@ -21,19 +18,9 @@ Zones represent different seasons of life:
 The game runs continuously: you drift, age, and face new challenges.  
 When you die, it shows your **final age** and whether you reached the King.
 
-## Philosophy
-This game is designed as a mirror of real life:
+## Design notes
 
-- **You cannot control age.** Time moves on regardless.  
-- **Difficulty shifts with age.** Youth is forgiving; old age less so.  
-- **Effort matters.** Consistency determines survival and progress.  
-- **Prime years (20–50) are critical.**  
-  > *“When you are in your prime it’s the best time to climb the success ladder.  
-  If you miss that period or start close to the end of your prime,  
-  you need to face a harsh truth — it will not be easy, and you will feel it in the game, it will become harder.  
-  So do not waste your time!”*  
-
-Ultimately, everyone dies. The journey and what you do along the way is what changes.
+I wanted to see whether a simple game could represent the passage of time and the feeling of making progress against obstacles. The age and difficulty rules are part of the game's metaphor, not advice about how people should live.
 
 ## How to Play
 **Start:**  
@@ -71,10 +58,9 @@ For a copy hosted on GitHub, open **Settings → Pages**, choose **Deploy from a
 - `style.css` — visuals (zones, HUD, highlights, game over).  
 - `main.js` — game state, drift, zones, death messaging, controls.  
 
-## Privacy & Safety
-- No network calls, analytics, or trackers.  
-- No tokens, no sensitive data.  
-- Safe to host and share publicly.  
+## Privacy
+
+The game uses the name and age entered at the start to run locally in the browser. The current game source has no network submission or analytics; the footer links back to my homepage.  
 
 ## License
 If you plan to share or accept contributions, add a license file (MIT is common).  
